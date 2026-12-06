@@ -25,5 +25,5 @@ I'm interested in data science, artificial intelligence, and software developmen
 
 <h2 align="center">GitHub Stats</h2>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=rose-pine&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=saracarri&theme=rose-pine&hide_border=true" />
 </p>
